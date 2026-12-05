@@ -67,7 +67,11 @@
      ============================================================ */
   nav{padding:30px 0; border-bottom:1px solid var(--line); transition:border-color .25s ease;}
   nav .wrap{display:flex; justify-content:space-between; align-items:center;}
+  /* brand = logo + name on top, tagline stacked underneath (top-left of the nav) */
+  .brand{display:flex; flex-direction:column; align-items:flex-start; gap:4px;}
   .logo{font-family:'Bricolage Grotesque'; font-size:1.2rem; font-weight:600; display:flex; align-items:center; gap:10px;}
+  /* tagline matches the footer text: same muted color and size */
+  .tagline{color:var(--muted); font-size:0.9rem;}
   .navlinks{display:flex; gap:32px; font-size:0.92rem; color:var(--muted);}
   .navlinks a:hover{color:var(--ink);}
   .navcta{border-bottom:1px solid var(--ink); padding-bottom:2px; font-weight:500; font-size:0.92rem;}
@@ -278,9 +282,12 @@
      ============================================================ -->
 <nav>
   <div class="wrap">
-    <div class="logo">
-    <img src="files/urbnnlogo.svg" alt="Urbnn" width="40" height="40">
-      Urbnn
+    <div class="brand">
+      <div class="logo">
+      <img src="files/urbnnlogo.svg" alt="Urbnn" width="40" height="40">
+        Urbnn
+      </div>
+      <div class="tagline">Crafted To Captivate</div>
     </div>
     <div class="navlinks">
       <div>More</div>
@@ -424,7 +431,7 @@
         <p>Where Spa meets City</p>
         <div class="postcard-foot"><span>Birch · Stain</span><b>$100</b></div>
       </div>
-      <div class="postcard">
+      <div class="postcard" aria-hidden="true">
         <div class="postcard-img"><img src="files/images/URBNNIMAGEHSVCart.png" alt="Golf at the Village"></div>
         <span class="place">Hot Springs Village, AR</span>
         <h3>Golf at the Village</h3>
@@ -484,7 +491,7 @@
       </div>
       <div class="grid-item">
         <div class="grid-item-img"><img src="files/images/URBNNIMAGESYLAR.png" alt="See you later!"></div>
-        <div class="grid-item-body"><h3>See You Later, Alligator!</h3></h3><p>See You Later Fridge Magnet</p><div class="grid-item-foot"><span>Birch</span><b>$12</b></div></div>
+        <div class="grid-item-body"><h3>See You Later, Alligator!</h3><p>See You Later Fridge Magnet</p><div class="grid-item-foot"><span>Birch</span><b>$12</b></div></div>
       </div>
     </div>
   </div>
